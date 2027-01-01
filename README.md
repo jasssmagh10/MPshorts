@@ -44,11 +44,15 @@ No Telegram API ID or API hash is needed. This workflow uses the Telegram Bot AP
 1. Create a new GitHub repository. A private repository is recommended.
 2. Copy all files in this folder into the repository.
 3. Add the four secrets above.
-4. Edit `topics.txt` with your own topics.
+4. Edit `topics.txt` with your own topics. Prefix a line with a category such as `[space]`, `[animals]`, or `[history]` to include it in category rotation; plain lines still work and use the `general` category.
 5. Open **Actions → Daily Short → Run workflow** for the first test.
 6. After a successful test, the workflow is scheduled twice daily. Scheduled runs use trigger anchors of 09:47 IST and 17:13 IST plus a randomized 0–45 minute delay. The YouTube scheduled-publish time is calculated as upload-completion time plus the configured offset (2 hours by default), so render/upload duration shifts publication later; these slots target Indian lunch and evening viewing windows rather than exact guaranteed publish times.
 
 The workflow can upload to YouTube when YouTube OAuth secrets are configured. Review the output and verify channel settings before enabling unattended public publishing.
+
+## Topic category rotation
+
+Topics are selected randomly from the unused pool, with two rotation rules: neither of the last two categories repeats when another category is available, and categories with the smallest used share of their pool are preferred. This keeps the feed varied and balanced without exhausting small categories early. `used_topics.txt` stores plain topic text without category prefixes, in the order topics were used or rejected, so rotation continues across runs and across a topic-list reset.
 
 ## Notes
 

@@ -1,7 +1,13 @@
 from __future__ import annotations
 
-import random
 from pathlib import Path
+
+from topic_selection import (
+    load_topics_with_categories,
+    load_used_ordered,
+    pick_next_topic,
+    recent_categories,
+)
 
 TOPICS_FILE = Path("topics.txt")
 USED_FILE = Path("used_topics.txt")
@@ -11,50 +17,38 @@ SELECTED_FILE = Path("selected_topic.txt")
 def load_topics(path: Path) -> list[str]:
     if not path.exists():
         raise SystemExit(f"{path} is missing")
-
-    seen: set[str] = set()
-    topics: list[str] = []
-    for line in path.read_text(encoding="utf-8").splitlines():
-        topic = line.strip()
-        if not topic or topic.startswith("#"):
-            continue
-        # Duplicate lines in topics.txt count as one topic; keep the first
-        # occurrence's wording as the canonical title.
-        if topic not in seen:
-            seen.add(topic)
-            topics.append(topic)
-
+    topics, _categories = load_topics_with_categories(path)
     if not topics:
         raise SystemExit(f"{path} contains no usable topics")
     return topics
 
 
 def load_used(path: Path) -> set[str]:
-    if not path.exists():
-        return set()
-    return {
-        line.strip()
-        for line in path.read_text(encoding="utf-8").splitlines()
-        if line.strip()
-    }
+    return set(load_used_ordered(path))
 
 
 def main() -> None:
-    topics = load_topics(TOPICS_FILE)
-    used = load_used(USED_FILE)
+    if not TOPICS_FILE.exists():
+        raise SystemExit(f"{TOPICS_FILE} is missing")
+
+    topics, categories = load_topics_with_categories(TOPICS_FILE)
+    if not topics:
+        raise SystemExit(f"{TOPICS_FILE} contains no usable topics")
+
+    used_ordered = load_used_ordered(USED_FILE)
+    used = set(used_ordered)
+    category_history = recent_categories(used_ordered, categories)
 
     if set(topics) <= used:
         # Every topic has already been used at least once — start a fresh
-        # cycle instead of failing the scheduled run.
+        # cycle instead of failing the scheduled run. Category history is
+        # kept so rotation also holds across the cycle boundary.
         print("All topics used once; starting a new cycle.")
         used = set()
         USED_FILE.write_text("", encoding="utf-8")
 
-    unused = [topic for topic in topics if topic not in used]
-    if unused:
-        # Shuffle the order each cycle so a reset list does not replay the
-        # same sequence of Shorts.
-        topic = random.choice(unused)
+    topic = pick_next_topic(topics, used, categories, category_history)
+    if topic is not None:
         SELECTED_FILE.write_text(topic + "\n", encoding="utf-8")
         print(topic)
         return

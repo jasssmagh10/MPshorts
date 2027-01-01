@@ -10,6 +10,13 @@ from pathlib import Path
 
 import requests
 
+from topic_selection import (
+    load_topics_with_categories,
+    load_used_ordered,
+    pick_next_topic as _pick_next_topic,
+    recent_categories,
+)
+
 
 MAX_TOPICS_PER_RUN = 6
 
@@ -375,20 +382,11 @@ def is_script_valid(script: str, cta: str) -> tuple[bool, str]:
 # ---------- topic selection ----------
 
 def load_topics(path: Path) -> list[str]:
-    seen, out = set(), []
-    for line in path.read_text(encoding="utf-8").splitlines():
-        t = line.strip()
-        if not t or t.startswith("#") or t in seen:
-            continue
-        seen.add(t)
-        out.append(t)
-    return out
+    return load_topics_with_categories(path)[0]
 
 
 def load_used(path: Path) -> set[str]:
-    if not path.exists():
-        return set()
-    return {l.strip() for l in path.read_text(encoding="utf-8").splitlines() if l.strip()}
+    return set(load_used_ordered(path))
 
 
 def append_used(path: Path, topic: str) -> None:
@@ -396,13 +394,18 @@ def append_used(path: Path, topic: str) -> None:
         f.write(topic + "\n")
 
 
-def pick_next_topic(topics: list[str], used: set[str]) -> str | None:
-    unused = [t for t in topics if t not in used]
-    if not unused:
-        return None
-    # Shuffle the order each cycle so a reset list does not replay the
-    # same sequence of Shorts.
-    return random.choice(unused)
+def pick_next_topic(
+    topics: list[str],
+    used: set[str],
+    categories: dict[str, str] | None = None,
+    recent_category_history: list[str] | None = None,
+) -> str | None:
+    return _pick_next_topic(
+        topics,
+        used,
+        categories=categories,
+        recent_category_history=recent_category_history,
+    )
 
 
 # ---------- generation ----------
@@ -510,25 +513,34 @@ def main() -> None:
     output_path = Path(sys.argv[3])
     selected_path = Path(sys.argv[4])
 
-    topics = load_topics(topics_path)
+    topics, categories = load_topics_with_categories(topics_path)
     if not topics:
         raise SystemExit(f"No topics found in {topics_path}")
 
-    used = load_used(used_path)
+    used_ordered = load_used_ordered(used_path)
+    used = set(used_ordered)
+    category_history = recent_categories(used_ordered, categories)
     tried_this_run = []
 
     for attempt in range(1, MAX_TOPICS_PER_RUN + 1):
-        topic = pick_next_topic(topics, used)
+        topic = pick_next_topic(topics, used, categories, category_history)
         if topic is None:
             print("All topics exhausted, resetting used list", file=sys.stderr)
             used_path.write_text("", encoding="utf-8")
             used = set()
-            topic = pick_next_topic(topics, used)
+            # Keep category_history so rotation also holds across the
+            # boundary between one topic cycle and the next.
+            topic = pick_next_topic(topics, used, categories, category_history)
             if topic is None:
                 raise SystemExit("No topics available after reset")
 
         tried_this_run.append(topic)
-        print(f"\n=== Topic {attempt}/{MAX_TOPICS_PER_RUN}: {topic} ===", file=sys.stderr)
+        category = categories.get(topic, "general")
+        category_history.append(category)
+        print(
+            f"\n=== Topic {attempt}/{MAX_TOPICS_PER_RUN} [{category}]: {topic} ===",
+            file=sys.stderr,
+        )
 
         try:
             gen_provider, format_name, title, script = generate(topic)
@@ -553,6 +565,7 @@ def main() -> None:
                     "search_terms": terms,
                     "generated_by": gen_provider,
                     "format": format_name,
+                    "category": category,
                     "verified_by": verdict,
                     "word_count": wc,
                 }, indent=2),
