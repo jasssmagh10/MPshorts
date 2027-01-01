@@ -397,10 +397,12 @@ def append_used(path: Path, topic: str) -> None:
 
 
 def pick_next_topic(topics: list[str], used: set[str]) -> str | None:
-    for t in topics:
-        if t not in used:
-            return t
-    return None
+    unused = [t for t in topics if t not in used]
+    if not unused:
+        return None
+    # Shuffle the order each cycle so a reset list does not replay the
+    # same sequence of Shorts.
+    return random.choice(unused)
 
 
 # ---------- generation ----------

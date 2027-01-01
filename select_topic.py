@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import random
 from pathlib import Path
 
 TOPICS_FILE = Path("topics.txt")
@@ -49,11 +50,14 @@ def main() -> None:
         used = set()
         USED_FILE.write_text("", encoding="utf-8")
 
-    for topic in topics:
-        if topic not in used:
-            SELECTED_FILE.write_text(topic + "\n", encoding="utf-8")
-            print(topic)
-            return
+    unused = [topic for topic in topics if topic not in used]
+    if unused:
+        # Shuffle the order each cycle so a reset list does not replay the
+        # same sequence of Shorts.
+        topic = random.choice(unused)
+        SELECTED_FILE.write_text(topic + "\n", encoding="utf-8")
+        print(topic)
+        return
 
     raise SystemExit("No topic could be selected — this should not happen")
 

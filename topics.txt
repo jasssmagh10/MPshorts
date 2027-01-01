@@ -1,60 +1,180 @@
-The last woolly mammoths died around the time the Great Pyramids were built
-The fax machine was invented before the American Civil War
-Harvard University was founded before calculus was invented
-The Ottoman Empire still existed when the Nintendo Wii was released
-The guillotine was still in use when the first Star Wars movie was released
-The first recorded webcam was created just to monitor a coffee pot
-The first computer mouse was made of wood
-A day on Earth was only 22 hours long during the age of the dinosaurs
-The last known widow of a Civil War veteran died in 2020
-The first iPhone was released before the last Blockbuster Video closed
-The oldest known tree is older than the invention of writing
-The Ottoman Empire still existed when the first U.S. skyscraper was built
-Saturn has a massive hexagonal storm at its north pole
-A day on Mercury is 59 Earth days, but a year is only 88 days
-Sunlight takes 8 minutes to reach Earth, but 100,000 years to escape the Sun's core
-Venus is the hottest planet, even though Mercury is closer to the Sun
-Jupiter has the shortest day of any planet, lasting just 10 hours
-There is a planet where it rains sideways glass
-The universe is expanding faster than the speed of light
-A teaspoon of a neutron star would weigh 6 billion tons on Earth
-Astronauts on the International Space Station see 16 sunrises a day
-The ocean floor is mapped to a lower resolution than the surface of Mars
-A day on Pluto lasts almost an entire Earth week
-The Moon experiences its own tectonic quakes known as moonquakes
-Earth has temporary mini-moons that orbit for a while then leave
-Lightning strikes Venus more often than it strikes Earth
-Mars is home to the tallest mountain in the solar system
-The Sun's gravity is so strong it bends starlight
-There is a giant cloud of water floating in deep space
-Penguins have knees hidden completely under their feathers
-Female kangaroos have three vaginas
-Ostrich eyes are bigger than their brains
-Polar bears have black skin and transparent fur
-Starfish do not have brains
-Honey never spoils, even after thousands of years
-An octopus has nine brains in total
-Fleas can jump 100 times their own body length
-A woodpecker's tongue wraps around its brain to protect it
-Toucans curl up into a ball to sleep
-Gorillas can catch human colds
-A duck's quack does not echo
-A crocodile cannot stick its tongue out
-Goats have rectangular pupils
-Slugs have four noses
-Camels have three eyelids
-Bats are the only mammals capable of true flight
-Peacocks have brown feathers, they just reflect light
-Cows have panoramic vision
-Snakes do not have eyelids
-Butterflies taste with their feet
-A group of jellyfish is called a smack
-A group of owls is called a parliament
-A group of ferrets is called a business
-A group of crows is called a murder
-Some turtles can breathe through their backsides
-Cows have best friends and get stressed when separated
-Bananas are berries, but strawberries are not
-A single cloud can weigh more than a million pounds
-Russia has a larger surface area than the dwarf planet Pluto
-Africa is the only continent with land in all four hemispheres
+Cleopatra lived closer in time to the iPhone than to the construction of the Great Pyramid
+Teaching at Oxford University began before the Aztec Empire was founded
+Nintendo began as a playing-card company in 1889
+Vikings reached North America centuries before Columbus
+The Antikythera mechanism was an ancient Greek geared device that tracked astronomical cycles
+Roman concrete could grow stronger after long exposure to seawater
+The moai statues of Easter Island have bodies buried beneath the ground
+Sudan has more pyramids than Egypt
+The Great Wall of China is a network of walls built over many centuries
+Chess developed from an Indian game called chaturanga
+The concept of zero as a number was developed in India
+Meghalaya has bridges grown from living tree roots
+The Iron Pillar of Delhi has resisted rust for more than a thousand years
+Stepwells in India stored water and stayed cooler than the surface
+The first programmable computer algorithm was written by Ada Lovelace
+The World Wide Web was released for free by CERN
+The first mobile phone call was made with a handset weighing over a kilogram
+QR codes were invented to track car parts in factories
+Velcro was inspired by burrs sticking to a dog's fur
+The first photograph needed an exposure lasting several hours
+Hot-air balloons carried humans into the sky before airplanes existed
+The Wright brothers ran a bicycle shop before building their airplane
+Hubble's blurry mirror was corrected with special corrective optics
+Voyager 1 is the farthest human-made object from Earth
+The Moon is slowly drifting away from Earth
+Venus spins backwards compared with most planets
+A day on Venus lasts longer than its year
+Saturn is less dense than water
+Uranus rotates almost on its side
+Neptune has the fastest winds in the solar system
+Jupiter's Great Red Spot is a storm wider than Earth
+Olympus Mons on Mars is about two and a half times Everest's height above its base
+Titan has lakes of liquid methane
+Enceladus sprays water from cracks near its south pole
+Europa probably hides a salty ocean beneath its ice
+Mars can have blue sunsets
+Earth's seasons are caused mainly by axial tilt, not distance from the Sun
+The asteroid belt's total mass is far less than the Moon's mass
+Pluto has a heart-shaped glacier
+Astronaut footprints on the Moon can remain for a very long time
+The observable universe is about 93 billion light-years across
+The Sun contains more than 99 percent of the solar system's mass
+The Milky Way and Andromeda galaxies are moving toward each other
+Light leaving the Sun takes about eight minutes to reach Earth
+GPS satellites must correct their clocks for relativity
+A lightning bolt can be hotter than the surface of the Sun
+Sound travels much faster through steel than through air
+Light slows down when it passes through diamond
+Liquid oxygen is blue
+Gallium metal can melt in a warm hand
+Bananas contain naturally radioactive potassium
+Ice floats because water expands as it freezes
+A rainbow is actually a full circle when seen from high enough
+Snowflakes grow with six-sided symmetry
+Sharks existed before trees
+Giraffes and humans both have seven neck vertebrae
+A mantis shrimp can strike with extreme speed
+Axolotls can regenerate parts of their heart and brain
+Greenland sharks can live for centuries
+Wombats produce cube-shaped droppings
+Male seahorses carry developing young in a brood pouch
+Reindeer eyes change colour with the seasons
+Cheetahs cannot roar like lions
+An octopus has blue blood
+Horseshoe crabs also have blue blood
+Koalas have fingerprints similar to human fingerprints
+Male platypuses produce venom
+A pistol shrimp's snap creates a collapsing bubble
+Tardigrades can survive exposure to the vacuum of space
+Wood frogs can freeze during winter and thaw in spring
+Common swifts can stay airborne for months
+Hummingbirds can fly backwards
+Peregrine falcons are the fastest animals in a dive
+Elephants can communicate through vibrations in the ground
+Honeybees communicate food locations with a waggle dance
+Some ants farm fungi for food
+Corals are animals, not plants
+A chameleon's tongue can launch faster than the blink of an eye
+Narwhals' long tusks are actually teeth
+Dolphins use signature whistles that work like names
+Ravens can solve multi-step puzzles
+Squirrels forget some buried seeds, helping trees spread
+Clownfish can change sex
+Some anglerfish males fuse with females
+Sea otters have exceptionally dense fur
+Bowhead whales can live for more than 200 years
+Antarctica is the largest desert on Earth
+Lake Baikal is the deepest lake in the world
+The Dead Sea shore is the lowest land on Earth
+Mount Chimborazo is farther from Earth's centre than Everest
+Iceland sits on a boundary where tectonic plates are pulling apart
+Mauna Kea is taller than Everest when measured from the ocean floor
+The Sahara was much greener thousands of years ago
+Madagascar has many species found nowhere else
+The Amazon River's main stem has no bridges
+The Congo is the deepest river in the world
+The Atacama is one of the driest non-polar places on Earth
+The Bay of Fundy has some of the highest tides on Earth
+Earth's core is about as hot as the surface of the Sun
+The Himalayas are still rising
+Africa is slowly splitting along the East African Rift
+Zealandia is a mostly submerged continent
+Russia spans eleven time zones
+The Great Barrier Reef is built by living organisms
+Phytoplankton produce a large share of Earth's oxygen
+Hydrothermal vents support ecosystems without sunlight
+The Mid-Atlantic Ridge runs through Iceland
+Salar de Uyuni can become a giant natural mirror after rain
+Socotra has dragon blood trees found almost nowhere else
+Mawsynram is among the wettest places on Earth
+Catatumbo in Venezuela is famous for frequent lightning
+Continents move at roughly the speed fingernails grow
+Babies are born with more bones than adults have
+The human brain contains about 86 billion neurons
+The cornea gets oxygen directly from the air
+Fingerprints begin forming before birth
+Tooth enamel is the hardest substance in the human body
+The liver can regenerate after losing part of its tissue
+DNA in a single human cell stretches about two metres when uncoiled
+Mitochondrial DNA is usually inherited from the mother
+Goosebumps are caused by tiny muscles pulling hairs upright
+The heart has its own electrical pacemaker
+Skin is the body's largest organ
+Human blood vessels form a network tens of thousands of kilometres long
+Sleep helps the brain clear waste products
+Bananas sold worldwide are mostly clones of one variety
+A pineapple forms from many fused berries
+Cashew nuts grow outside the cashew fruit
+Peanuts are legumes that mature underground
+Vanilla comes from an orchid
+Saffron is made from the stigmas of crocus flowers
+Cinnamon is dried tree bark
+Nutmeg and mace come from the same fruit
+Coffee beans are seeds inside cherries
+Black, green and white tea can come from the same plant species
+Modern corn was domesticated from a grass called teosinte
+Broccoli, cauliflower, cabbage and kale are the same species
+Chili heat affects mammals much more than birds
+Real wasabi is rare and much sushi wasabi is horseradish based
+Popcorn pops because water inside the kernel turns to steam
+Carrots were not always orange
+Bamboo is a grass
+A giant sequoia is among the most massive living trees
+Baobab trees store water in their trunks
+Venus flytraps count touches before snapping shut
+Rafflesia produces one of the largest flowers in the world
+Young sunflowers track the Sun across the sky
+Mimosa leaves fold when touched
+The Pando aspen colony is a single connected organism
+Seagrass in Shark Bay forms a huge clonal plant
+Mangroves can filter salt from seawater
+Mushrooms are fungi, not plants
+Lichens are partnerships between fungi and photosynthetic partners
+Ferns reproduce with spores instead of seeds
+Jackfruit is one of the largest fruits that grows on a tree
+The first cities arose in Mesopotamia
+Cuneiform writing began partly for accounting
+Polynesian navigators crossed the Pacific using stars, waves and birds
+Timbuktu became a major centre of manuscripts and learning
+The Terracotta Army figures have individually modelled faces
+Machu Picchu was built without iron tools or wheeled vehicles
+Aztec chinampas were highly productive raised garden beds
+Aboriginal Australian cultures have roots stretching back more than 65,000 years
+The Inca road network stretched across the Andes
+Stonehenge's bluestones were transported from far away
+Ancient Egyptian pyramids were built by organised labour crews
+The Panama Canal uses locks to lift ships over land
+The Channel Tunnel runs beneath the English Channel
+The Burj Khalifa is so tall residents on different floors can see sunset at different times
+The Eiffel Tower grows slightly taller in summer heat
+The Leaning Tower of Pisa was stabilised by removing soil from one side
+The Taj Mahal's minarets tilt slightly outward
+Penicillin was discovered after mould contaminated a bacterial culture
+The first successful powered airplane flight lasted only 12 seconds
+The first human spaceflight lasted less than two hours
+A total solar eclipse happens because the Moon and Sun appear similar in size
+Halley's Comet is expected to return in 2061
+The Moon has water ice in permanently shadowed craters
+Mercury is slowly shrinking as its interior cools
+Black holes can spin and drag spacetime around them
